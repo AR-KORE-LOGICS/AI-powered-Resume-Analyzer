@@ -1,0 +1,23 @@
+DEMO JOB DESCRIPTION - FICTIONAL ROLE
+
+Frontend Engineer, Product Experience
+Northstar Labs | Remote
+
+Northstar Labs is looking for a Frontend Engineer to build clear, accessible product experiences for a growing customer base. You will work closely with designers, product managers, and backend engineers to turn complex workflows into simple interfaces.
+
+What you will do
+- Build and maintain responsive web applications using React, TypeScript, JavaScript, HTML, and CSS.
+- Translate Figma designs into polished, accessible interfaces and reusable components.
+- Improve performance and usability using customer feedback and product data.
+- Integrate REST APIs and collaborate on testing and release quality.
+- Communicate technical decisions clearly with cross-functional partners.
+
+What we are looking for
+- At least 3 years of frontend development experience with React and TypeScript.
+- A strong grasp of accessibility and responsive design.
+- Experience using Figma and collaborating with product designers.
+- Comfortable working with SQL to investigate product data.
+- Familiarity with AWS, Docker, and CI/CD workflows.
+- Evidence of measurable improvements in products you have built.
+
+This role and company are fictional. Use the accompanying demo resume to try the analyzer. The sample intentionally includes some matching and some missing skills.
